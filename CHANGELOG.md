@@ -10,6 +10,7 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+- fix: Install Trivy from a pinned release tarball whose SHA-256 is verified, replacing the apt-repo route — that route needed the `apt-key` helper, which the current `ubuntu-latest` image no longer ships, so `Install Trivy` failed every run before the build started
 - chore: update github.com/IBM/sarama to v1.62.0, github.com/bborbe/badgerkv to v1.11.35, github.com/bborbe/boltkv to v1.17.1, github.com/bborbe/collection to v1.21.9, github.com/bborbe/cqrs to v0.6.18, github.com/bborbe/errors to v1.7.1, github.com/bborbe/http to v1.28.1, github.com/bborbe/kafka to v1.30.4, github.com/bborbe/kv to v1.21.31, github.com/bborbe/log to v1.7.10, github.com/bborbe/memorykv to v1.7.2, github.com/bborbe/parse to v1.12.8, github.com/bborbe/run to v1.13.0, github.com/bborbe/time to v1.27.30, github.com/bborbe/validation to v1.5.12
 
 ## v0.7.13
